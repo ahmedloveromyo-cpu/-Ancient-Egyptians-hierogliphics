@@ -1,0 +1,6 @@
+{
+  "name": "Ancient Egyptian Hieroglyphs",
+  "description": "A gamified, interactive application for learning ancient Egyptian hieroglyphs, featuring learning paths, flashcards, Duolingo-style quizzes, and streak mechanics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
